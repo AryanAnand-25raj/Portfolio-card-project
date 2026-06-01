@@ -1,25 +1,23 @@
-import logo from './logo.svg';
-import './App.css';
+// 1. import Statements if we need to add the import statements 
+import './App.css'; 
 
-function App() {
-  return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
-  );
+import PortfolioCard from './components/PortfolioCard';
+
+//2. Components function (always need to start with the capital letter)
+function App(){
+
+    //3. javascript logic we need to understand 
+
+    
+    //4.return jsx (the Ui)
+
+    return(
+      <div className="App">
+        <PortfolioCard/>
+      </div>
+    );
 }
+
+// 5.Export so  other files can use it 
 
 export default App;
