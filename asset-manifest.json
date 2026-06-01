@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/Portfolio-card-project/static/css/main.663f37c9.css",
+    "main.js": "/Portfolio-card-project/static/js/main.2c721310.js",
+    "static/js/453.323ff8f8.chunk.js": "/Portfolio-card-project/static/js/453.323ff8f8.chunk.js",
+    "static/media/aryan.jpg": "/Portfolio-card-project/static/media/aryan.a16de07b355851074dbd.jpg",
+    "index.html": "/Portfolio-card-project/index.html",
+    "main.663f37c9.css.map": "/Portfolio-card-project/static/css/main.663f37c9.css.map",
+    "main.2c721310.js.map": "/Portfolio-card-project/static/js/main.2c721310.js.map",
+    "453.323ff8f8.chunk.js.map": "/Portfolio-card-project/static/js/453.323ff8f8.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.663f37c9.css",
+    "static/js/main.2c721310.js"
+  ]
+}
